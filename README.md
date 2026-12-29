@@ -16,7 +16,7 @@ MEPhI · School 21
 🥉 **Nuclear IT Hack 2026** · 3rd place — Raman Spectroscopy  
 **Nuclear IT Hack 2026** — AI transcription & speaker diarization  
 **Impulse TI 2026** — technical interview platform  
-**RVB × MEPhI 2026** — urban data map
+**RWB × MEPhI 2026** — urban data map
 
 ### `$ links`
 
